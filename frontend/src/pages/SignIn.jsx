@@ -1,0 +1,93 @@
+const SignIn = () => {
+    return (
+        <div className="h-dvh w-full overflow-hidden bg-neutral-100 flex items-center justify-center px-4 py-3 sm:px-8 sm:py-4 md:px-12 lg:px-16">
+            {/* Center Card: 2 Equal Parts */}
+            <div className="w-full max-w-4xl max-h-full md:h-[520px] bg-white rounded-2xl shadow-xl overflow-hidden grid grid-cols-1 md:grid-cols-2">
+                {/* Left Part: Black Brand Panel */}
+                <div className="bg-black text-white flex flex-row md:flex-col items-center justify-center gap-3 md:gap-4 px-5 py-3 md:p-10 text-center">
+                    {/* Add your logo and project name here later */}
+                    <div className="w-9 h-9 md:w-24 md:h-24 rounded-lg md:rounded-2xl border border-dashed border-neutral-600 flex items-center justify-center text-[10px] md:text-xs uppercase tracking-widest text-neutral-400">
+                        Logo
+                    </div>
+                    <h2 className="text-lg md:text-3xl font-semibold tracking-wide text-white">
+                        Project Name
+                    </h2>
+                </div>
+
+                {/* Right Part: Sign In Form */}
+                <div className="flex flex-col px-5 py-5 sm:px-7 sm:py-6 md:px-9 md:py-7">
+                    <div className="mb-4 text-center">
+                        <h1 className="text-xl sm:text-2xl font-semibold text-black tracking-tight leading-tight">
+                            Welcome back
+                        </h1>
+                        <p className="text-xs sm:text-sm text-neutral-500">
+                            Sign in to your account
+                        </p>
+                    </div>
+
+                    <form className="flex flex-col gap-3 my-auto">
+                        {/* Email Field (Required) */}
+                        <div className="flex flex-col gap-0.5">
+                            <label
+                                htmlFor="email"
+                                className="text-xs sm:text-sm font-medium text-neutral-800"
+                            >
+                                Email <span className="text-red-500">*</span>
+                            </label>
+                            <input
+                                id="email"
+                                name="email"
+                                type="email"
+                                placeholder="Enter your email"
+                                className="w-full h-9 sm:h-10 px-3 text-sm text-neutral-900 bg-white border border-neutral-300 rounded-lg outline-none placeholder:text-neutral-400 focus:border-black focus:ring-1 focus:ring-black transition-colors"
+                            />
+                            {/* Fixed height prevents layout shift when error toggles */}
+                            <small className="block h-4 text-[11px] leading-4 text-red-500">
+                                {/* Email is required */}
+                            </small>
+                        </div>
+
+                        {/* Password Field (Required) */}
+                        <div className="flex flex-col gap-0.5">
+                            <label
+                                htmlFor="password"
+                                className="text-xs sm:text-sm font-medium text-neutral-800"
+                            >
+                                Password <span className="text-red-500">*</span>
+                            </label>
+                            <input
+                                id="password"
+                                name="password"
+                                type="password"
+                                placeholder="Enter your password"
+                                className="w-full h-9 sm:h-10 px-3 text-sm text-neutral-900 bg-white border border-neutral-300 rounded-lg outline-none placeholder:text-neutral-400 focus:border-black focus:ring-1 focus:ring-black transition-colors"
+                            />
+                            {/* Fixed height prevents layout shift when error toggles */}
+                            <small className="block h-4 text-[11px] leading-4 text-red-500">
+                                {/* Password is required */}
+                            </small>
+                        </div>
+
+                        {/* Submit Button */}
+                        <button
+                            type="submit"
+                            className="mt-2 w-full h-9 sm:h-10 rounded-lg bg-black text-white text-sm font-medium tracking-wide hover:bg-neutral-800 transition-colors cursor-pointer"
+                        >
+                            Sign In
+                        </button>
+
+                        {/* Navigate to Sign Up (static UI only) */}
+                        <p className="text-center text-xs sm:text-sm text-neutral-600 mt-1">
+                            Don&apos;t have an account?{" "}
+                            <span className="font-medium text-black underline underline-offset-4 cursor-pointer hover:text-neutral-700">
+                                Sign Up
+                            </span>
+                        </p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    );
+};
+
+export default SignIn;

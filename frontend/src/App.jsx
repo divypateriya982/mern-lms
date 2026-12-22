@@ -1,6 +1,10 @@
+import MainRoutes from "./Routes/MainRoutes";
+
 const App = () => {
   return (
-    <div>App</div>
+    <div>
+      <MainRoutes />
+    </div>
   )
 }
 
