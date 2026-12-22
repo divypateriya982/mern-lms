@@ -1,0 +1,9 @@
+/* Import Google Fonts - OutFit */
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+
+/* Import Tailwind Css */
+@import "tailwindcss";
+
+* {
+  font-family: "Outfit", sans-serif;
+}
