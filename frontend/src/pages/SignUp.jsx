@@ -100,7 +100,14 @@ const SignUp = () => {
 
                         {/* Role Field (Required: Student or Educator) */}
                         <div className="flex flex-col gap-0.5 pt-1">
-                            <div className="grid grid-cols-2 gap-3">
+                            <div className="relative grid grid-cols-2 gap-3">
+                                <span
+                                    aria-hidden="true"
+                                    title="Required"
+                                    className="pointer-events-none absolute -top-2 -right-2 text-sm font-medium leading-none text-red-500"
+                                >
+                                    *
+                                </span>
                                 <label className="cursor-pointer">
                                     <input
                                         type="radio"
