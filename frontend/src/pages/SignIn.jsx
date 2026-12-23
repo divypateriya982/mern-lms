@@ -71,9 +71,15 @@ const SignIn = () => {
                                 <IoMdEyeOff className="absolute top-1/2 right-3 -translate-y-1/2 text-lg text-neutral-500 hover:text-black cursor-pointer transition-colors" />
                             </div>
                             {/* Fixed height prevents layout shift when error toggles */}
-                            <small className="block h-4 text-[11px] leading-4 text-red-500">
-                                {/* Password is required */}
-                            </small>
+                            <div className="flex items-center justify-between gap-2">
+                                <small className="block h-4 flex-1 min-w-0 truncate text-[11px] leading-4 text-red-500">
+                                    {/* Password is required */}
+                                </small>
+                                {/* Add forgot password navigation/action here later */}
+                                <span className="shrink-0 whitespace-nowrap text-[11px] sm:text-xs font-medium text-neutral-600 hover:text-black hover:underline underline-offset-4 cursor-pointer transition-colors">
+                                    Forgot password?
+                                </span>
+                            </div>
                         </div>
 
                         {/* Submit Button */}
