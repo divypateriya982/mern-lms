@@ -58,13 +58,18 @@ const SignIn = () => {
                             >
                                 Password <span className="text-red-500">*</span>
                             </label>
-                            <input
-                                id="password"
-                                name="password"
-                                type="password"
-                                placeholder="Enter your password"
-                                className="w-full h-9 sm:h-10 px-3 text-sm text-neutral-900 bg-white border border-neutral-300 rounded-lg outline-none placeholder:text-neutral-400 focus:border-black focus:ring-1 focus:ring-black transition-colors"
-                            />
+                            <div className="relative">
+                                <input
+                                    id="password"
+                                    name="password"
+                                    type="password"
+                                    placeholder="Enter your password"
+                                    className="w-full h-9 sm:h-10 pl-3 pr-10 text-sm text-neutral-900 bg-white border border-neutral-300 rounded-lg outline-none placeholder:text-neutral-400 focus:border-black focus:ring-1 focus:ring-black transition-colors"
+                                />
+                                {/* Toggle conditionally when logic is added */}
+                                <IoMdEye className="absolute top-1/2 right-3 -translate-y-1/2 text-lg text-neutral-500 hover:text-black cursor-pointer transition-colors" />
+                                <IoMdEyeOff className="absolute top-1/2 right-3 -translate-y-1/2 text-lg text-neutral-500 hover:text-black cursor-pointer transition-colors" />
+                            </div>
                             {/* Fixed height prevents layout shift when error toggles */}
                             <small className="block h-4 text-[11px] leading-4 text-red-500">
                                 {/* Password is required */}
