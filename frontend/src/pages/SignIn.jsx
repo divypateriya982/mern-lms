@@ -1,8 +1,11 @@
+import { IoMdEye, IoMdEyeOff } from "react-icons/io";
+import { FcGoogle } from "react-icons/fc";
+
 const SignIn = () => {
     return (
         <div className="h-dvh w-full overflow-hidden bg-neutral-100 flex items-center justify-center px-4 py-3 sm:px-8 sm:py-4 md:px-12 lg:px-16">
             {/* Center Card: 2 Equal Parts */}
-            <div className="w-full max-w-4xl max-h-full md:h-[520px] bg-white rounded-2xl shadow-xl overflow-hidden grid grid-cols-1 md:grid-cols-2">
+            <div className="w-full max-w-4xl max-h-full md:h-130 bg-white rounded-2xl shadow-xl overflow-hidden grid grid-cols-1 md:grid-cols-2">
                 {/* Left Part: Black Brand Panel */}
                 <div className="bg-black text-white flex flex-row md:flex-col items-center justify-center gap-3 md:gap-4 px-5 py-3 md:p-10 text-center">
                     {/* Add your logo and project name here later */}
@@ -25,7 +28,7 @@ const SignIn = () => {
                         </p>
                     </div>
 
-                    <form className="flex flex-col gap-3 my-auto">
+                    <form className="flex flex-col gap-2 sm:gap-2.5 my-auto">
                         {/* Email Field (Required) */}
                         <div className="flex flex-col gap-0.5">
                             <label
@@ -71,14 +74,32 @@ const SignIn = () => {
                         {/* Submit Button */}
                         <button
                             type="submit"
-                            className="mt-2 w-full h-9 sm:h-10 rounded-lg bg-black text-white text-sm font-medium tracking-wide hover:bg-neutral-800 transition-colors cursor-pointer"
+                            className="mt-1 w-full h-9 sm:h-10 rounded-lg bg-black text-white text-sm font-medium tracking-wide hover:bg-neutral-800 transition-colors cursor-pointer"
                         >
                             Sign In
                         </button>
 
+                        {/* Or Continue Divider */}
+                        <div className="flex items-center gap-3 w-full my-0.5">
+                            <div className="flex-1 h-px bg-[#c4c4c4]" />
+                            <span className="text-xs text-neutral-500 whitespace-nowrap">
+                                Or continue
+                            </span>
+                            <div className="flex-1 h-px bg-[#c4c4c4]" />
+                        </div>
+
+                        {/* Google Button (static UI only) */}
+                        <button
+                            type="button"
+                            className="w-full h-9 sm:h-10 rounded-lg border border-neutral-300 bg-white text-neutral-800 text-sm font-medium flex items-center justify-center gap-2 hover:bg-neutral-50 hover:border-neutral-400 transition-colors cursor-pointer"
+                        >
+                            <FcGoogle className="text-lg shrink-0" />
+                            <span>Google</span>
+                        </button>
+
                         {/* Navigate to Sign Up (static UI only) */}
                         <p className="text-center text-xs sm:text-sm text-neutral-600 mt-1">
-                            Don&apos;t have an account?{" "}
+                            Don't have an account?{" "}
                             <span className="font-medium text-black underline underline-offset-4 cursor-pointer hover:text-neutral-700">
                                 Sign Up
                             </span>
